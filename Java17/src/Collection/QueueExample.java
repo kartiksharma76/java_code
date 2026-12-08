@@ -12,6 +12,6 @@ public class QueueExample {
         System.out.println("Printing Order:");
         while (!printQueue.isEmpty()) {
             System.out.println("Printing: " + printQueue.poll());
-        }
+           }
     }
 }
